@@ -1,1 +1,1 @@
-![](https://github.com/jhsyydmz/ios-coreanimation/blob/master/animationSwift/animationSwift/turntable.png)
+![](https://github.com/jhsyydmz/ios-coreanimation/blob/master/animationSwift/animationSwift/iosnaimation.png)
