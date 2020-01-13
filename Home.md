@@ -1,1 +1,1 @@
-animationSwift/animationSwift/turntable.png
+![](animationSwift/animationSwift/turntable.png)
