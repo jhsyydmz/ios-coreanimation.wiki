@@ -1,1 +1,1 @@
-![](animationSwift/animationSwift/turntable.png)Welcome to the ios-coreanimation wiki!
+animationSwift/animationSwift/turntable.png
